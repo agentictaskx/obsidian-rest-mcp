@@ -1,0 +1,20 @@
+{
+  "name": "obsidian-rest-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing Obsidian Local REST API as Claude Code tools",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "undici": "^8.0.2",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.2",
+    "typescript": "^5.8.3"
+  }
+}
